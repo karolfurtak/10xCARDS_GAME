@@ -1,0 +1,379 @@
+{
+  "name": "Słowniczek Techniczny SWE-agent",
+  "cards": [
+    {
+      "id": "1",
+      "question": "Dokument wymagań produktowych to ustrukturyzowany dokument opisujący cele, funkcje, wymagania i ograniczenia projektowanego produktu, stanowiący wspólny punkt odniesienia dla zespołów produktowych, technicznych i biznesowych.",
+      "answers": [
+        "PRD (Product Requirements Document)",
+        "Timebox",
+        "Framework",
+        "CI/CD"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "2",
+      "question": "Generowanie pomysłów na nowe funkcje, eksploracja alternatywnych podejść do rozwiązania problemu technicznego oraz tworzenie koncepcji projektowych w interaktywnej sesji z AI.",
+      "answers": [
+        "Endpointy",
+        "Brainstorming",
+        "Audyty",
+        "SSO/SCIM"
+      ],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "3",
+      "question": "Limit czasu wykonywania komend lub sesji agenta. Można go modyfikować w plikach konfiguracyjnych, aby rozszerzyć czas działania dla testów, kompilacji czy długich procesów.",
+      "answers": [
+        "Timebox",
+        "Pipeline",
+        "VCS/PR",
+        "React"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "4",
+      "question": "Autouzupełnianie kodu z kontekstu pliku i projektu.",
+      "answers": [
+        "Inline Completions",
+        "CLI",
+        "ADR (Architectural Decision Records)",
+        "ReAct (Reason + Act)"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "5",
+      "question": "Konwersacyjny asystent do wyjaśnień, generowania kodu i debugowania.",
+      "answers": [
+        "Chat",
+        "RAG",
+        "Zero-retention",
+        "Hooks"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "6",
+      "question": "Zautomatyzowane refaktory, generatory testów i dokumentacji, stosowanie patchy.",
+      "answers": [
+        "TCO - Total Cost of Ownership",
+        "Polityki Retencji",
+        "Code actions",
+        "Wyspy serwerwe"
+      ],
+      "correctAnswerIndex": 2
+    },
+    {
+      "id": "7",
+      "question": "Indeksowanie całej bazy kodu, wyszukiwanie semantyczne, skoki po symbolach.",
+      "answers": [
+        "Repo-Level Context",
+        "mock",
+        "serwer developerski",
+        "dist (folder)"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "8",
+      "question": "Planowanie, edycje wieloplikowe, walidacja testami.",
+      "answers": [
+        "Agenci",
+        "ADR (Architectural Decision Records)",
+        "Mock mode",
+        "package.json"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "9",
+      "question": "System kontroli wersji, np. GIT.",
+      "answers": [
+        "VCS/PR",
+        "Models (folder)",
+        "Postgres (PostgreSQL)",
+        "Markdown (pliki .md)"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "10",
+      "question": "Automatyzacja procesów budowania, testowania i wdrażania, np. GitHub Actions, pliki YAML.",
+      "answers": [
+        "CI/CD",
+        "src (folder)",
+        "Brainstorming",
+        "ADR (Architectural Decision Records)"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "11",
+      "question": "Całkowity koszt posiadania, często używany w kontekście rozliczeń abonamentowych za AI.",
+      "answers": [
+        "TCO - Total Cost of Ownership",
+        "TypeScript",
+        "Mock mode",
+        "full-stack"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "12",
+      "question": "Wyszukiwanie semantyczne używane do znajdowania relevantnych fragmentów dokumentacji lub kodu.",
+      "answers": [
+        "RAG - wyszukiwanie semantyczne",
+        "Chat",
+        "Dokumentacja inline",
+        "Type Hints"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "13",
+      "question": "Systemy logowania jednokrotnego i zarządzania tożsamościami, zapewniające bezpieczeństwo i kontrolę dostępu.",
+      "answers": [
+        "Rate limiter",
+        "SSO/SCIM",
+        "Pipeline",
+        "Metaframework"
+      ],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "14",
+      "question": "Mechanizm kontroli wielkości zmian (patchy) wprowadzanych przez agentów lub deweloperów.",
+      "answers": [
+        "Checkpointy (kontrola wielkości patchy)",
+        "React",
+        "Brainstorming",
+        "VCS/PR"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "15",
+      "question": "Polityka nieprzechowywania danych, kluczowa dla bezpieczeństwa przy pracy z wrażliwym kodem.",
+      "answers": [
+        "Zero-retention",
+        "Agenci",
+        "Presja czasowa (ukryty koszt organizacyjny)",
+        "Wyspy serwerwe"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "16",
+      "question": "Zabezpieczenie prawne chroniące przed roszczeniami dotyczącymi własności intelektualnej, oferowane w niektórych planach AI.",
+      "answers": [
+        "IP indemnity",
+        "Timebox",
+        "Astro",
+        "Framework"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "17",
+      "question": "Paradygmat działania agentów AI, polegający na rozumowaniu (Reason) i podejmowaniu akcji (Act).",
+      "answers": [
+        "ReAct (Reason + Act)",
+        "SRP (Single Responsibility Principle)",
+        "stack",
+        "serwer developerski"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "18",
+      "question": "Protokół komunikacyjny dla modeli AI, używany przez serwery takie jak Context7 do dostarczania aktualnej dokumentacji.",
+      "answers": [
+        "MCP (protokół)",
+        "Polityki Retencji",
+        "Mermaid.js",
+        "Hooks"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "19",
+      "question": "Standardowe moduły do tworzenia, odczytu, aktualizacji i usuwania danych (Create, Read, Update, Delete).",
+      "answers": [
+        "Endpointy",
+        "Moduły CRUD",
+        "Context switching (ukryty koszt organizacyjny)",
+        "Brainstorming"
+      ],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "20",
+      "question": "Proces przeglądu zmian w kodzie, często zautomatyzowany przez boty.",
+      "answers": [
+        "Audyty",
+        "Dokumentacja inline",
+        "DevOps Engineer",
+        "Wyspy serwerwe"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "21",
+      "question": "Zasady określające, jak długo dane (np. logi, commity) są przechowywane w systemie.",
+      "answers": [
+        "Polityki Retencji",
+        "stack",
+        "ADR (Architectural Decision Records)",
+        "Layouts (folder)"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "22",
+      "question": "Typowy cykl życia zadania w projekcie: od zgłoszenia, przez planowanie, implementację zmian, aż po pull request i review.",
+      "answers": [
+        "issue > plan > zmiany > PR > review",
+        "pages (folder)",
+        "serwer developerski",
+        "Aliasy w informatyce"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "23",
+      "question": "Dbanie o czystość i porządek w repozytorium kodu, np. poprzez regularne usuwanie starych gałęzi.",
+      "answers": [
+        "Repo hygiene",
+        "Context switching (ukryty koszt organizacyjny)",
+        "IDE",
+        "Endpointy"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "24",
+      "question": "Plik konfiguracyjny w repozytorium, który zawiera instrukcje i wskazówki dla agentów automatyzujących zadania programistyczne.",
+      "answers": [
+        "Agents.md",
+        "Astro",
+        "Supabase Auth",
+        "React"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "25",
+      "question": "Zasada mówiąca, że pliki i moduły powinny mieć jedno, jasno określone przeznaczenie.",
+      "answers": [
+        "SRP (Single Responsibility Principle)",
+        "CSS (Cascading Style Sheets)",
+        "CI/CD",
+        "RAG"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "26",
+      "question": "Struktura lub zestaw narzędzi i bibliotek, które ułatwiają tworzenie aplikacji, definiując jej ogólną architekturę.",
+      "answers": [
+        "Framework",
+        "Postgres (PostgreSQL)",
+        "Chat",
+        "Hooks"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "27",
+      "question": "Framework wyższego poziomu, zbudowany na innym frameworku, aby dostarczyć więcej funkcji i narzędzi (np. Next.js dla Reacta).",
+      "answers": [
+        "Metaframework",
+        "tryb developerski (uruchomienia aplikacji)",
+        "Timebox",
+        "Mock mode"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "28",
+      "question": "Plik konfiguracyjny, który mówi kompilatorowi TypeScript (tsc), jak ma przetwarzać kod, traktowany jako główny punkt projektu.",
+      "answers": [
+        "tsconfig.json",
+        "git",
+        "Type Hints",
+        "Moduły CRUD"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "29",
+      "question": "Wydzielone fizycznie lub logicznie obszary w centrum danych, składające się z grupy serwerów o wspólnym przeznaczeniu, konfiguracji lub funkcji.",
+      "answers": [
+        "Wyspy serwerwe",
+        "serwer developerski",
+        "SSO/SCIM",
+        "React"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "30",
+      "question": "Proces odczytania ciągu znaków w formacie JSON, sprawdzenia jego poprawności i przekształcenia na strukturę danych dostępną w języku programowania.",
+      "answers": [
+        "Parsowanie JSON",
+        "mock",
+        "RAG",
+        "diff"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "31",
+      "question": "Alternatywne nazwy lub skróty służące do identyfikacji obiektów, poleceń lub adresów, upraszczające nazewnictwo i wykonywanie operacji.",
+      "answers": [
+        "Aliasy w informatyce",
+        "Framework",
+        "Context switching (ukryty koszt organizacyjny)",
+        "CI/CD"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "32",
+      "question": "Mechanizmy umożliwiające automatyczne wykonywanie określonych akcji w odpowiedzi na konkretne zdarzenia w systemie, pozwalające 'podczepić się' do różnych etapów działania programu.",
+      "answers": [
+        "Hooks",
+        "serwer developerski",
+        "VCS/PR",
+        "Models (folder)"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "33",
+      "question": "Darmowy serwer MCP (Model Context Protocol) dostarczający aktualną, wersjo-specyficzną dokumentację do edytorów kodu AI, rozwiązujący problem halucynacji LLM.",
+      "answers": [
+        "CONTEXT7 (Context7.com)",
+        "RAG",
+        "Presja czasowa (ukryty koszt organizacyjny)",
+        "Chat"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "34",
+      "question": "Konkretny adres URL w API, który przyjmuje żądania i zwraca odpowiedzi, np. https://api.openai.com/v1/chat/completions.",
+      "answers": [
+        "Endpointy",
+        "SRP (Single Responsibility Principle)",
+        "full-stack",
+        "Polityki Retencji"
+      ],
+      "correctAnswerIndex": 0
+    }
+  ]
+}
