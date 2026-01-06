@@ -18,14 +18,14 @@ bool Deck::loadFromFile(const std::string& filename) {
     }
 
     try {
-        json data;
-        file >> data;
+    json data;
+    file >> data;
 
-        name = data["name"];
-        for (const auto& item : data["cards"]) {
-            Card card;
-            card.id = item["id"];
-            card.question = item["question"];
+    name = data["name"];
+    for (const auto& item : data["cards"]) {
+        Card card;
+        card.id = item["id"];
+        card.question = item["question"];
             card.answers = item["answers"].get<std::vector<std::string>>();
             card.correctAnswerIndex = item["correctAnswerIndex"];
             cards.push_back(card);

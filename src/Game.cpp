@@ -90,7 +90,7 @@ bool Game::init() {
         std::cerr << "Could not load deck from path: " << deckPath << std::endl;
         return false;
     }
-    
+
     loadCard();
     updateHintTexture();
 

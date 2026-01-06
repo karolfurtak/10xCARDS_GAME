@@ -1,0 +1,203 @@
+{
+  "name": "Diagnostyka pojazdów samochodowych",
+  "cards": [
+    {
+      "id": "1",
+      "question": "Jakie jest główne zadanie układu hamulcowego pojazdu?",
+      "answers": [
+        "Wytworzenie momentów hamujących w celu zmniejszenia prędkości lub zatrzymania pojazdu.",
+        "Zwiększenie przyczepności opon do nawierzchni.",
+        "Poprawa właściwości aerodynamicznych pojazdu.",
+        "Chłodzenie silnika podczas jazdy."
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "2",
+      "question": "Co negatywnie wpływa na działanie i wymagania eksploatacyjne układu hamulcowego?",
+      "answers": [
+        "Procesy zużycia elementów ciernych układu.",
+        "Regularne mycie pojazdu.",
+        "Zmiana opon na zimowe.",
+        "Stosowanie paliwa wysokiej jakości."
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "3",
+      "question": "Od czego głównie zależą diagnostyczne metody badań układów hamulcowych?",
+      "answers": [
+        "Od przeznaczenia i rozwiązań konstrukcyjnych układu.",
+        "Od koloru lakieru pojazdu.",
+        "Od marki zamontowanych opon.",
+        "Od rodzaju tapicerki wewnątrz pojazdu."
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "4",
+      "question": "Co jest fundamentalnym czynnikiem przy wyborze metody diagnostycznej dla układu hamulcowego?",
+      "answers": [
+        "Sposób uruchamiania mechanizmów hamulcowych.",
+        "Maksymalna prędkość pojazdu.",
+        "Pojemność silnika.",
+        "Rok produkcji samochodu."
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "5",
+      "question": "Jakimi metodami przeprowadza się badanie kontrolne układu zawieszenia w stacjach diagnostycznych?",
+      "answers": [
+        "Głównie organoleptycznymi, a amortyzatory na specjalnych stanowiskach.",
+        "Wyłącznie za pomocą zaawansowanych urządzeń laserowych.",
+        "Poprzez jazdę próbną na torze testowym.",
+        "Analizując dane z komputera pokładowego pojazdu."
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "6",
+      "question": "Co obejmują oględziny zewnętrzne układu zawieszenia?",
+      "answers": [
+        "Kompletność, prawidłowość montażu i stan techniczny elementów.",
+        "Pomiar ciśnienia w oponach.",
+        "Sprawdzenie poziomu płynu hamulcowego.",
+        "Ocenę stanu lakieru na elementach zawieszenia."
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "7",
+      "question": "Na czym polega określenie stanu technicznego amortyzatorów metodami przyrządowymi?",
+      "answers": [
+        "Na rejestrowaniu charakterystyk amplitudowych i porównywaniu ich z wzorcami.",
+        "Na mierzeniu twardości gumowych elementów.",
+        "Na badaniu składu chemicznego oleju w amortyzatorze.",
+        "Na osłuchiwaniu pracy zawieszenia stetoskopem."
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "8",
+      "question": "Która z metod badania amortyzatorów opiera się na analizie amplitudy drgań w funkcji czasu?",
+      "answers": [
+        "Metoda SCHOCKTESTER firmy BOGE.",
+        "Metoda SA 20 firmy MAHA.",
+        "Metoda EUSAMA.",
+        "Metoda MSD 3000 firmy MAHA."
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "9",
+      "question": "Co to jest wskaźnik EUSAMA?",
+      "answers": [
+        "Stosunek minimalnego dynamicznego nacisku opony do nacisku statycznego.",
+        "Maksymalna amplituda drgań koła w milimetrach.",
+        "Procentowa skuteczność tłumienia według algorytmu firmy Boge.",
+        "Liczba drgań na sekundę w teście rezonansowym."
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "10",
+      "question": "Jaki wynik w teście EUSAMA oznacza 'niedostateczną skuteczność tłumienia'?",
+      "answers": [
+        "0-20%",
+        "21-40%",
+        "41-60%",
+        "Powyżej 60%"
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "11",
+      "question": "Jaka jest dopuszczalna różnica wskaźnika EUSAMA dla kół jednej osi?",
+      "answers": [
+        "Nie powinna być większa niż 20%.",
+        "Nie powinna być większa niż 10%.",
+        "Nie powinna być większa niż 30%.",
+        "Nie ma określonej granicy."
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "12",
+      "question": "W którym zakresie częstotliwości drgań występują maksymalne wychylenia kół, kluczowe dla bezpieczeństwa?",
+      "answers": [
+        "W zakresie częstotliwości rezonansowych (6-8 Hz).",
+        "W zakresie wysokich częstotliwości (powyżej 16 Hz).",
+        "W zakresie niskich częstotliwości (poniżej 5 Hz).",
+        "Częstotliwość nie ma wpływu na bezpieczeństwo."
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "13",
+      "question": "Jakie kryterium oceny (metoda Boge) decyduje o niezdatności amortyzatora na podstawie amplitudy drgań?",
+      "answers": [
+        "Gdy maksymalna amplituda Amax jest większa od wartości granicznej Agr.",
+        "Gdy maksymalna amplituda Amax jest mniejsza od wartości granicznej Agr.",
+        "Gdy amplituda jest stała w całym teście.",
+        "Gdy wykres jest idealnie gładki."
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "14",
+      "question": "Czym różnią się stanowiska BOGE i EUSAMA pod względem sposobu wymuszenia drgań?",
+      "answers": [
+        "W BOGE drgania wymusza układ dźwigniowy, a w EUSAMA napęd jest bezpośredni.",
+        "W BOGE napęd jest bezpośredni, a w EUSAMA przez układ dźwigniowy.",
+        "Oba stanowiska używają napędu bezpośredniego z silnika.",
+        "Oba stanowiska używają układu dźwigniowego ze sprężyną."
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "15",
+      "question": "Jakie są początkowe parametry wymuszenia w stanowisku typu BOGE?",
+      "answers": [
+        "Częstotliwość ok. 16 Hz, amplituda ok. 9 mm.",
+        "Częstotliwość ok. 25 Hz, amplituda ok. 6 mm.",
+        "Częstotliwość ok. 16 Hz, amplituda ok. 6 mm.",
+        "Częstotliwość ok. 25 Hz, amplituda ok. 9 mm."
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "16",
+      "question": "Jakie są początkowe parametry wymuszenia w stanowiskach typu EUSAMA?",
+      "answers": [
+        "Częstotliwość ok. 25 Hz, amplituda ok. 6 mm.",
+        "Częstotliwość ok. 16 Hz, amplituda ok. 9 mm.",
+        "Częstotliwość ok. 25 Hz, amplituda ok. 9 mm.",
+        "Częstotliwość ok. 16 Hz, amplituda ok. 6 mm."
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "17",
+      "question": "Do jakiego typu pojazdów stosuje się opisane urządzenia do diagnozowania amortyzatorów (BOGE, EUSAMA)?",
+      "answers": [
+        "Tylko do samochodów osobowych i pochodnych.",
+        "Do wszystkich typów pojazdów, w tym ciężarowych.",
+        "Tylko do samochodów ciężarowych.",
+        "Do samochodów osobowych i motocykli."
+      ],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "18",
+      "question": "Jak diagnozuje się zawieszenie w samochodach ciężarowych?",
+      "answers": [
+        "Metodami organoleptycznymi.",
+        "Na stanowiskach typu BOGE z większym obciążeniem.",
+        "Za pomocą zaawansowanej analizy komputerowej.",
+        "Na specjalnych stanowiskach typu EUSAMA dla ciężarówek."
+      ],
+      "correctAnswerIndex": 0
+    }
+  ]
+}
